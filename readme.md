@@ -6,7 +6,7 @@ MyIP CLI is a simple command line tool to get your public IP address from Amazon
 ## Installation
 
 ```sh
-go install github.com/natebosscher/myip-cli/cmd/myip@latest
+go install github.com/ntbosscher/myip-cli/cmd/myip@latest
 ```
 
 ## Usage
